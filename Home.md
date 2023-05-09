@@ -21,3 +21,6 @@
 ## RedHat family
 - [CentOS 7](https://github.com/fsquillace/junest/issues/327)
 - [Rocky Linux 8](https://github.com/fsquillace/junest/issues/327)
+- [Scientific Linux 7](https://github.com/fsquillace/junest/issues/327)
+- Amazon Linux
+- Orcale Linux
