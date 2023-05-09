@@ -24,3 +24,6 @@
 - [Scientific Linux 7](https://github.com/fsquillace/junest/issues/327)
 - Amazon Linux
 - Orcale Linux
+
+## Others
+- alpine [kernel too old]
