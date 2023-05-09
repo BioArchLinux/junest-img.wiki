@@ -1,5 +1,8 @@
 # Support Distributions
 
+## Arch family
+- Arch Linux (latest)
+
 ## Debian family
 - Debian (latest)
 - Ubuntu (latest)
